@@ -63,36 +63,38 @@
     <!-- 投手业绩表 -->
     <div class="table-container team-table-section">
       <div class="section-header">投手业绩</div>
-      <el-table :data="pitchers" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'pitchers')">
-        <el-table-column prop="name" label="投手" min-width="120" />
-        <el-table-column prop="cost" label="消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="iap" label="IAP回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
-        </el-table-column>
-        <el-table-column prop="iaa" label="IAA回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
-        </el-table-column>
-        <el-table-column prop="grant_cost" label="赠款消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="roi" label="ROI" width="100" sortable="custom" align="center">
-          <template #default="{ row }">
-            <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
-          </template>
-        </el-table-column>
-        <el-table-column prop="profit" label="利润" width="140" sortable="custom" align="right">
-          <template #default="{ row }">
-            <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
-          </template>
-        </el-table-column>
-        <el-table-column prop="roi" label="趋势" width="80" align="center">
-          <template #default="{ row }">
-            <span :style="{ color: getTrendColor(row.roi), fontWeight: 700, fontSize: '16px' }">{{ getTrendIcon(row.roi) }}</span>
-          </template>
-        </el-table-column>
-      </el-table>
+      <div class="table-scroll-wrap">
+        <el-table :data="pitchers" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'pitchers')">
+          <el-table-column prop="name" label="投手" min-width="140" fixed="left" />
+          <el-table-column prop="cost" label="消耗" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="iap" label="IAP回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
+          </el-table-column>
+          <el-table-column prop="iaa" label="IAA回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
+          </el-table-column>
+          <el-table-column prop="grant_cost" label="赠款消耗" min-width="110" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="roi" label="ROI" min-width="100" sortable="custom" align="center">
+            <template #default="{ row }">
+              <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
+            </template>
+          </el-table-column>
+          <el-table-column prop="profit" label="利润" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">
+              <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
+            </template>
+          </el-table-column>
+          <el-table-column prop="roi" label="趋势" min-width="70" align="center">
+            <template #default="{ row }">
+              <span :style="{ color: getTrendColor(row.roi), fontWeight: 700, fontSize: '16px' }">{{ getTrendIcon(row.roi) }}</span>
+            </template>
+          </el-table-column>
+        </el-table>
+      </div>
       <div v-if="pitchersSummary" class="summary-row">
         <span class="summary-label">合计</span>
         <span class="summary-val">{{ formatNumber(pitchersSummary.cost) }}</span>
@@ -108,31 +110,33 @@
     <!-- 代理商汇总表 -->
     <div class="table-container team-table-section">
       <div class="section-header">代理商汇总</div>
-      <el-table :data="agency" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'agency')">
-        <el-table-column prop="name" label="代理商" min-width="120" />
-        <el-table-column prop="cost" label="消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="iap" label="IAP回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
-        </el-table-column>
-        <el-table-column prop="iaa" label="IAA回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
-        </el-table-column>
-        <el-table-column prop="grant_cost" label="赠款消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="roi" label="ROI" width="100" sortable="custom" align="center">
-          <template #default="{ row }">
-            <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
-          </template>
-        </el-table-column>
-        <el-table-column prop="profit" label="利润" width="140" sortable="custom" align="right">
-          <template #default="{ row }">
-            <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
-          </template>
-        </el-table-column>
-      </el-table>
+      <div class="table-scroll-wrap">
+        <el-table :data="agency" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'agency')">
+          <el-table-column prop="name" label="代理商" min-width="140" fixed="left" />
+          <el-table-column prop="cost" label="消耗" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="iap" label="IAP回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
+          </el-table-column>
+          <el-table-column prop="iaa" label="IAA回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
+          </el-table-column>
+          <el-table-column prop="grant_cost" label="赠款消耗" min-width="110" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="roi" label="ROI" min-width="100" sortable="custom" align="center">
+            <template #default="{ row }">
+              <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
+            </template>
+          </el-table-column>
+          <el-table-column prop="profit" label="利润" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">
+              <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
+            </template>
+          </el-table-column>
+        </el-table>
+      </div>
       <div v-if="agencySummary" class="summary-row">
         <span class="summary-label">合计</span>
         <span class="summary-val">{{ formatNumber(agencySummary.cost) }}</span>
@@ -147,31 +151,33 @@
     <!-- 链路类型表 -->
     <div class="table-container team-table-section">
       <div class="section-header">链路类型</div>
-      <el-table :data="typeData" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'typeData')">
-        <el-table-column prop="name" label="类型" min-width="120" />
-        <el-table-column prop="cost" label="消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="iap" label="IAP回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
-        </el-table-column>
-        <el-table-column prop="iaa" label="IAA回收" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
-        </el-table-column>
-        <el-table-column prop="grant_cost" label="赠款消耗" width="130" sortable="custom" align="right">
-          <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
-        </el-table-column>
-        <el-table-column prop="roi" label="ROI" width="100" sortable="custom" align="center">
-          <template #default="{ row }">
-            <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
-          </template>
-        </el-table-column>
-        <el-table-column prop="profit" label="利润" width="140" sortable="custom" align="right">
-          <template #default="{ row }">
-            <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
-          </template>
-        </el-table-column>
-      </el-table>
+      <div class="table-scroll-wrap">
+        <el-table :data="typeData" v-loading="loading" stripe style="width: 100%" @sort-change="(s) => handleSort(s, 'typeData')">
+          <el-table-column prop="name" label="类型" min-width="140" fixed="left" />
+          <el-table-column prop="cost" label="消耗" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="iap" label="IAP回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iap) }}</template>
+          </el-table-column>
+          <el-table-column prop="iaa" label="IAA回收" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.iaa) }}</template>
+          </el-table-column>
+          <el-table-column prop="grant_cost" label="赠款消耗" min-width="110" sortable="custom" align="right">
+            <template #default="{ row }">{{ formatNumber(row.grant_cost) }}</template>
+          </el-table-column>
+          <el-table-column prop="roi" label="ROI" min-width="100" sortable="custom" align="center">
+            <template #default="{ row }">
+              <span :class="getRoiClass(row.roi)">{{ formatRoi(row.roi) }}</span>
+            </template>
+          </el-table-column>
+          <el-table-column prop="profit" label="利润" min-width="120" sortable="custom" align="right">
+            <template #default="{ row }">
+              <span :class="getProfitClass(row.profit)">{{ formatProfit(row.profit) }}</span>
+            </template>
+          </el-table-column>
+        </el-table>
+      </div>
       <div v-if="typeSummary" class="summary-row">
         <span class="summary-label">合计</span>
         <span class="summary-val">{{ formatNumber(typeSummary.cost) }}</span>
@@ -295,16 +301,38 @@ async function handleClearCache() {
   }
 }
 
-onMounted(() => fetchData())
+onMounted(() => fetchData().catch(err => console.error('[TeamData] 初始化失败:', err)))
 </script>
 
 <style scoped>
 .team-stats-grid {
   grid-template-columns: repeat(4, 1fr);
   margin-bottom: 1.5rem;
+  gap: 1rem;
 }
 
 .team-table-section {
   margin-bottom: 1.5rem;
+}
+
+.team-table-section .el-table {
+  font-size: 0.85rem;
+}
+
+.table-scroll-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1024px) {
+  .team-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .team-stats-grid {
+    grid-template-columns: 1fr;
+  }
 }
 </style>

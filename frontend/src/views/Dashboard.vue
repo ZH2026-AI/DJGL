@@ -16,34 +16,52 @@
       </div>
     </div>
 
-    <div class="stats-grid" v-loading="loading">
+    <div class="stats-grid dashboard-stats-grid" v-loading="loading">
       <div class="stat-card">
-        <div class="stat-value cost">{{ formatMoney(stats.cost) }}</div>
-        <div class="stat-label">今日消耗</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value iap">{{ formatMoney(stats.iap) }}</div>
-        <div class="stat-label">IAP回收</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value iaa">{{ formatMoney(stats.iaa) }}</div>
-        <div class="stat-label">IAA回收</div>
-      </div>
-      <div class="stat-card stat-card--featured" :class="{ negative: stats.profit < 0 }">
-        <div class="stat-value profit" :class="{ negative: stats.profit < 0 }">
-          {{ formatMoney(stats.profit) }}
+        <div class="stat-card-icon indigo">💰</div>
+        <div class="stat-card-body">
+          <div class="stat-value cost">{{ formatMoney(stats.cost) }}</div>
+          <div class="stat-label">今日消耗</div>
         </div>
-        <div class="stat-label">利润</div>
       </div>
       <div class="stat-card">
-        <div class="stat-value roi">{{ stats.roi }}%</div>
-        <div class="stat-label">ROI</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value" :class="stats.cost_change > 0 ? 'up' : stats.cost_change < 0 ? 'down' : ''">
-          {{ stats.cost_change > 0 ? '+' : '' }}{{ stats.cost_change }}%
+        <div class="stat-card-icon emerald">📥</div>
+        <div class="stat-card-body">
+          <div class="stat-value iap">{{ formatMoney(stats.iap) }}</div>
+          <div class="stat-label">IAP回收</div>
         </div>
-        <div class="stat-label">环比变化</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon amber">📤</div>
+        <div class="stat-card-body">
+          <div class="stat-value iaa">{{ formatMoney(stats.iaa) }}</div>
+          <div class="stat-label">IAA回收</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon rose">💵</div>
+        <div class="stat-card-body">
+          <div class="stat-value profit" :class="{ negative: stats.profit < 0 }">
+            {{ formatMoney(stats.profit) }}
+          </div>
+          <div class="stat-label">利润</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon indigo">📊</div>
+        <div class="stat-card-body">
+          <div class="stat-value roi">{{ stats.roi }}%</div>
+          <div class="stat-label">ROI</div>
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-icon amber">📈</div>
+        <div class="stat-card-body">
+          <div class="stat-value" :class="stats.cost_change > 0 ? 'up' : stats.cost_change < 0 ? 'down' : ''">
+            {{ stats.cost_change > 0 ? '+' : '' }}{{ stats.cost_change }}%
+          </div>
+          <div class="stat-label">环比变化</div>
+        </div>
       </div>
     </div>
 
@@ -224,7 +242,7 @@ function handleResize() {
 }
 
 onMounted(() => {
-  fetchData()
+  fetchData().catch(err => console.error('[Dashboard] 初始化失败:', err))
   window.addEventListener('resize', handleResize)
 })
 
@@ -244,14 +262,10 @@ onUnmounted(() => {
 .stat-value.roi { color: var(--color-primary); }
 .stat-value.up { color: var(--color-danger); }
 .stat-value.down { color: var(--color-success); }
-.chart-container { margin-bottom: 24px; }
-.stats-grid { grid-template-columns: repeat(4, 1fr); }
-.stat-card--featured {
-  grid-column: span 2;
-  border-left: 3px solid var(--color-success);
-}
-.stat-card--featured.negative {
-  border-left-color: var(--color-danger);
+.chart-container { margin-bottom: 1.5rem; min-height: 320px; }
+.dashboard-stats-grid {
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
 }
 .mini-table { width: 100%; border-collapse: collapse; }
 .mini-table th {
@@ -272,4 +286,16 @@ onUnmounted(() => {
 .recent-name { font-weight: 500; }
 .recent-meta { font-size: 12px; color: var(--text-secondary); }
 .empty { text-align: center; padding: 40px 0; color: var(--text-tertiary); }
+
+@media (max-width: 1024px) {
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 </style>

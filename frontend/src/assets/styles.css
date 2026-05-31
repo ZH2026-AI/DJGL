@@ -281,7 +281,7 @@ code {
 }
 
 .page-content {
-  padding: 1.5rem 1rem;
+  padding: 1.5rem 1.5rem 2rem;
   flex: 1;
   min-width: 0;
 }
@@ -495,14 +495,14 @@ code {
    ───────────────────────────────────────── */
 .stat-card {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   background: var(--bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
-  padding: 1.25rem;
+  padding: 1rem 1.25rem;
   display: flex;
   align-items: flex-start;
-  gap: 16px;
+  gap: 14px;
   transition: all 0.3s;
 }
 
@@ -603,6 +603,7 @@ code {
   border: 1px solid var(--color-border);
   background-image: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(16, 185, 129, 0.08), transparent),
                     linear-gradient(to bottom, rgba(255, 255, 255, 0.02), transparent);
+  margin-bottom: 1.25rem;
 }
 
 .table-container::before {
@@ -1444,7 +1445,62 @@ code {
 .cloud-link:hover { color: var(--color-primary); }
 
 /* ─────────────────────────────────────────
-   20. Responsive
+   20. Section Headers & Summary Rows
+   ───────────────────────────────────────── */
+.section-header {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--color-border);
+  letter-spacing: -0.01em;
+}
+
+.section-header::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 14px;
+  background: var(--color-primary);
+  border-radius: 1.5px;
+  margin-right: 8px;
+}
+
+.summary-row {
+  display: flex;
+  align-items: center;
+  padding: 0.625rem 1.25rem;
+  background: var(--color-primary-light);
+  border-top: 2px solid var(--color-primary);
+  font-weight: 600;
+  font-size: 0.8rem;
+  color: var(--text-primary);
+  gap: 0;
+}
+
+.summary-label {
+  flex: 0 0 120px;
+  min-width: 120px;
+  padding-right: 1rem;
+}
+
+.summary-val {
+  flex: 0 0 130px;
+  min-width: 130px;
+  text-align: right;
+  padding-right: 1rem;
+}
+
+.summary-val:last-child {
+  flex: 0 0 220px;
+  min-width: 220px;
+}
+
+/* ─────────────────────────────────────────
+   22. Responsive
    ───────────────────────────────────────── */
 @media (max-width: 1024px) {
   .dashboard-grid {
@@ -1455,7 +1511,7 @@ code {
 @media (max-width: 768px) {
   .sidebar {
     transform: translateX(calc(-1 * var(--sidebar-width)));
-    z-index: 1000;
+    z-index: var(--z-overlay);
   }
   .sidebar.open {
     transform: translateX(0);
@@ -1467,7 +1523,7 @@ code {
     position: fixed;
     inset: 0;
     background: var(--bg-overlay);
-    z-index: 999;
+    z-index: calc(var(--z-overlay) - 1);
     backdrop-filter: blur(2px);
   }
 
@@ -1476,7 +1532,7 @@ code {
   }
 
   .page-content {
-    padding: 1rem;
+    padding: 1rem 1rem 1.5rem;
   }
 
   .header {
@@ -1511,8 +1567,43 @@ code {
   }
 }
 
+@media (max-width: 480px) {
+  .page-content {
+    padding: 0.75rem;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-card {
+    padding: 1rem;
+  }
+
+  .stat-value,
+  .stat-number {
+    font-size: 1.5rem;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ─────────────────────────────────────────
-   21. Scrollbar
+   23. Page Wrapper (transition support)
+   ───────────────────────────────────────── */
+.page-wrapper {
+  min-height: 0;
+  width: 100%;
+}
+
+/* ─────────────────────────────────────────
+   24. Scrollbar
    ───────────────────────────────────────── */
 ::-webkit-scrollbar {
   width: 6px;
@@ -1530,7 +1621,7 @@ code {
 }
 
 /* ─────────────────────────────────────────
-   22. Utilities
+   25. Utilities
    ───────────────────────────────────────── */
 .text-mono {
   font-family: var(--font-mono);
@@ -1577,7 +1668,7 @@ code {
 }
 
 /* ─────────────────────────────────────────
-   23. Animations
+   26. Animations
    ───────────────────────────────────────── */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(10px); }
@@ -1605,7 +1696,7 @@ code {
 }
 
 /* ─────────────────────────────────────────
-   24. Accessibility
+   27. Accessibility
    ───────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -1628,7 +1719,7 @@ code {
 }
 
 /* ─────────────────────────────────────────
-   25. Additional Element Plus Overrides
+   28. Additional Element Plus Overrides
    ───────────────────────────────────────── */
 
 .el-tag {
@@ -1824,7 +1915,7 @@ code {
   display: none;
 }
 
-/* ── 26. Additional Element Plus Overrides ── */
+/* ── 30. Additional Element Plus Overrides ── */
 
 .el-checkbox__input.is-checked .el-checkbox__inner {
   background-color: var(--color-primary);
@@ -1882,7 +1973,7 @@ code {
 }
 
 /* ─────────────────────────────────────────
-   27. Login Page（对齐数据管理系统登录页风格）
+   29. Login Page（对齐数据管理系统登录页风格）
    ───────────────────────────────────────── */
 .login-container {
   min-height: 100vh;
@@ -2113,7 +2204,7 @@ code {
    ───────────────────────────────────────── */
 .data-card {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   background: var(--bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-2xl);
@@ -2140,7 +2231,7 @@ code {
 
 .metric-card {
   position: relative;
-  overflow: hidden;
+  overflow: visible;
   background: var(--bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
@@ -2220,13 +2311,6 @@ code {
 .badge-gray { background: var(--bg-subtle); color: var(--text-secondary); }
 
 /* Section header（对齐数据管理系统区块标题） */
-.section-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.5rem;
-}
-
 .section-title {
   font-size: 1.125rem;
   font-weight: 700;
@@ -2276,12 +2360,16 @@ code {
 
 /* ─── 分段标题（统一） ─── */
 .section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   padding: 0.875rem 1.25rem;
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--text-primary);
   background: var(--bg-subtle);
   border-bottom: 1px solid var(--border-light);
+  margin-bottom: 0;
 }
 
 /* ─── 合计行（统一） ─── */
