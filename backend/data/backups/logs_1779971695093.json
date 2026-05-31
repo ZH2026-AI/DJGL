@@ -1,0 +1,3148 @@
+[
+  {
+    "id": "861d12aa-22c6-4361-8294-13c3619cd911",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.19041.6456",
+    "created_at": "2026-05-12T06:55:43.578Z"
+  },
+  {
+    "id": "677c05c3-47ca-4e61-a78a-c8a176603c79",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-12T07:05:36.035Z"
+  },
+  {
+    "id": "63ac30ea-cca5-45b4-915c-78d5e3d46a44",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-12T07:06:17.312Z"
+  },
+  {
+    "id": "f4239915-9c8d-4119-b5c7-4e06a25add5e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-12T07:20:00.761Z"
+  },
+  {
+    "id": "aa6b252e-f63c-48c7-9cbf-34fbe32442b9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-12T07:20:03.144Z"
+  },
+  {
+    "id": "2d7c67bd-18eb-481a-aaf1-528275cbf9f3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "870e5b02-08a8-4434-b9d8-071c22b1e4b5",
+    "created_at": "2026-05-12T07:29:44.884Z"
+  },
+  {
+    "id": "59ab5832-103e-4201-9e36-f7417659b55a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; zh-CN) WindowsPowerShell/5.1.19041.6456",
+    "created_at": "2026-05-12T07:31:48.236Z"
+  },
+  {
+    "id": "85cefbd9-b4a7-4e83-90cc-54535df3e1d8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "a2be4142-9876-46fd-ab29-9366b28a961e",
+    "created_at": "2026-05-12T07:59:54.049Z"
+  },
+  {
+    "id": "ec0a4f49-4c74-456d-a995-91ba6b355265",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "1fc1f312-d8d4-431f-befe-cea6b55a4fba",
+    "created_at": "2026-05-12T07:59:55.515Z"
+  },
+  {
+    "id": "520f51bc-74f1-4f29-8a4b-391a57b37753",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ac7f2d2a-ec15-4446-871c-8d97f6aca62c",
+    "created_at": "2026-05-12T07:59:56.771Z"
+  },
+  {
+    "id": "030cc670-ece7-425d-94ef-f07e465417b9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "2d03961c-e208-4ed5-a0a4-5b6cb3cee1b8",
+    "created_at": "2026-05-12T08:00:01.378Z"
+  },
+  {
+    "id": "6b3a373b-37e7-44d2-a0a9-95f6308bff4b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ebbee627-8707-4455-b753-758bf446a5b1",
+    "created_at": "2026-05-12T08:00:32.470Z"
+  },
+  {
+    "id": "2ebf177e-510d-4524-9812-25dbb73e4bb2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "870e5b02-08a8-4434-b9d8-071c22b1e4b5",
+    "created_at": "2026-05-12T08:00:38.310Z"
+  },
+  {
+    "id": "f0b83cd3-2f8e-49e4-bdaf-5e64538d155e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "376f65ec-9f5e-4e96-adbc-4110ae1e607f",
+    "created_at": "2026-05-12T08:00:55.540Z"
+  },
+  {
+    "id": "aa07800e-8ad0-4701-b9cc-c374bb76dd37",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "376f65ec-9f5e-4e96-adbc-4110ae1e607f",
+    "created_at": "2026-05-12T08:36:52.141Z"
+  },
+  {
+    "id": "7dc545f8-4a59-4fc6-9b39-4cf56dfa3703",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T08:37:36.060Z"
+  },
+  {
+    "id": "f891b83b-678a-4d92-92ae-910b5ed8375a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T08:39:23.081Z"
+  },
+  {
+    "id": "59c9d104-78a8-4f39-92ef-34d87eebf2f4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T09:03:10.437Z"
+  },
+  {
+    "id": "f27ca44e-66e6-4942-b3ed-5f1c467a3305",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T09:03:57.640Z"
+  },
+  {
+    "id": "82fa7bd2-9fb8-48f0-8c7d-50133fdb52be",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "96861f57-4652-41d5-993b-b7475ba6cdaf",
+    "created_at": "2026-05-12T09:20:14.644Z"
+  },
+  {
+    "id": "4deab994-ac78-4b69-924f-bee0b444bea4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T10:40:46.162Z"
+  },
+  {
+    "id": "c00bfbff-fd0c-46f6-a7b6-eceb3da54aba",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T10:59:04.770Z"
+  },
+  {
+    "id": "2c2945bd-5968-49e8-94e6-6773d6cf5ed0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T10:59:12.110Z"
+  },
+  {
+    "id": "fe228da5-c06f-4561-ad3b-805815b488f9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T10:59:26.118Z"
+  },
+  {
+    "id": "6c7d30fb-5b1f-4d66-9469-d7cfdfb560c0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T11:24:42.642Z"
+  },
+  {
+    "id": "f6add625-5b08-4ed8-8225-4064d653fec3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T11:24:46.074Z"
+  },
+  {
+    "id": "d8add27d-bb15-4503-8e69-527b5d5adafb",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T11:26:50.527Z"
+  },
+  {
+    "id": "7a2b2ab2-53bc-4ba9-893e-5b4e374ce2b4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T11:41:58.724Z"
+  },
+  {
+    "id": "257f8ad6-f945-47f2-addb-17dc4c89fa56",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T11:42:04.347Z"
+  },
+  {
+    "id": "203f2ee4-4f5f-4afa-950b-735d7e7e29e8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-12T11:43:44.466Z"
+  },
+  {
+    "id": "5e49fdda-b7e9-4f93-b50b-e807de7cf3d6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-12T11:43:56.599Z"
+  },
+  {
+    "id": "19fe80bc-f80c-4f48-88e1-055ed188609d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-12T11:44:11.946Z"
+  },
+  {
+    "id": "8ed044f4-e7f0-4298-a894-b7ba2717eced",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:04:24.617Z"
+  },
+  {
+    "id": "8a6ea5d5-841d-438a-95c0-3627a9b2085a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:04:24.639Z"
+  },
+  {
+    "id": "18c92e6d-c595-40bc-82fc-2a9b8d97c296",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:04:25.673Z"
+  },
+  {
+    "id": "0ceb594a-60f8-4296-aa44-f226a4e890c2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:04:25.723Z"
+  },
+  {
+    "id": "5a8e39f1-4b14-4819-9cb6-67036856b51b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:09:33.585Z"
+  },
+  {
+    "id": "8172abe8-da45-44bf-b0b5-a75285522dc8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:09:33.631Z"
+  },
+  {
+    "id": "eacd9203-7b14-4eac-ad08-cb3cc386e1df",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:10:20.923Z"
+  },
+  {
+    "id": "dc7e1f9b-ae2d-4a54-8668-9c810688988d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:10:20.984Z"
+  },
+  {
+    "id": "28743470-ea52-42fd-b7bb-3564a9c5ba60",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:27:34.583Z"
+  },
+  {
+    "id": "cf8f2e4a-d955-428c-ab31-f5a2c77302f4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:27:34.625Z"
+  },
+  {
+    "id": "afc3f2c0-f9f9-4dde-91f2-17adfcc6df51",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:28:16.150Z"
+  },
+  {
+    "id": "21c8bdb3-3d6c-4d01-8b2a-ad47b8a1d309",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:28:16.210Z"
+  },
+  {
+    "id": "3d2c0cba-3030-4c79-9ed0-e16b4bafacd5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:33:08.440Z"
+  },
+  {
+    "id": "2567f86f-5e39-470e-ab54-4982c869d828",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:33:08.489Z"
+  },
+  {
+    "id": "43c7446b-5166-4de2-949f-c13e66ca1ab4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:36:27.415Z"
+  },
+  {
+    "id": "3863a384-ce8c-430e-9c75-62699b5cceac",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:36:27.445Z"
+  },
+  {
+    "id": "6f73aa23-2bf1-498a-94da-645ec7f81202",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:36:43.917Z"
+  },
+  {
+    "id": "887c1117-6417-418c-a8e0-40b14a29d282",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:36:43.926Z"
+  },
+  {
+    "id": "8046f2ce-2f35-4474-b21f-2039fe9f0ef9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T14:43:45.438Z"
+  },
+  {
+    "id": "788c8849-3b2f-4edb-8fb0-2c3551cb9237",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T14:43:45.519Z"
+  },
+  {
+    "id": "f97e8538-28ed-4f7b-8f00-c83c4977bdcf",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-12T15:00:14.752Z"
+  },
+  {
+    "id": "28fcfa83-1bd7-4e93-ac57-9b5ae5adbf8d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-12T21:15:50.324Z"
+  },
+  {
+    "id": "d91644a7-9b18-4b21-96ae-8587239c7854",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T21:15:50.380Z"
+  },
+  {
+    "id": "6662b08c-86b7-4335-b263-2035fae48757",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-12T21:16:00.783Z"
+  },
+  {
+    "id": "d7252ee7-9823-47ed-967c-95c13f82be3b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-12T21:16:03.511Z"
+  },
+  {
+    "id": "4ac75622-0a36-49c3-aae0-140f2550d266",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-13T04:53:29.461Z"
+  },
+  {
+    "id": "28c3c67d-3e00-4ca5-9232-8359ecfcb6eb",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-13T04:55:03.072Z"
+  },
+  {
+    "id": "2eb7cab8-7f5d-422a-b87f-06d48a510305",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-13T04:55:04.542Z"
+  },
+  {
+    "id": "4ffb253d-b36f-4e89-93f8-122c4d789014",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-13T04:55:06.178Z"
+  },
+  {
+    "id": "37946254-41f2-40a2-86fa-498facb4e9fe",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-13T04:55:06.619Z"
+  },
+  {
+    "id": "43c9ead1-cfb2-43c5-aa9d-13f439f5dda5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:11.782Z"
+  },
+  {
+    "id": "50f7d7a0-92ed-408d-be87-ef876e9cd2a0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:12.079Z"
+  },
+  {
+    "id": "905a9945-96c0-4a61-beb5-6be8bc611a85",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:12.420Z"
+  },
+  {
+    "id": "3beed5c0-3870-4c8b-b791-69c4483efacb",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:12.861Z"
+  },
+  {
+    "id": "8cba15e5-a772-4a41-ab07-9369a2a3e058",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:13.798Z"
+  },
+  {
+    "id": "0e6c1f81-4702-4b25-8409-4eebfa3cf80b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T04:55:14.100Z"
+  },
+  {
+    "id": "6be096d8-c69c-4201-b597-df35c8f41ed6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "ca6f556d-b0cd-4aff-8ce9-3225a891310e",
+    "created_at": "2026-05-13T05:01:33.679Z"
+  },
+  {
+    "id": "0553f45e-5ebf-4959-82a9-9f01a31f65be",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "ca6f556d-b0cd-4aff-8ce9-3225a891310e",
+    "created_at": "2026-05-13T05:01:39.263Z"
+  },
+  {
+    "id": "a8410b6d-3b80-4c30-ae34-0a530e4d3168",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "ca6f556d-b0cd-4aff-8ce9-3225a891310e",
+    "created_at": "2026-05-13T05:01:43.606Z"
+  },
+  {
+    "id": "03881920-e17c-455e-a125-8de79d05e228",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-13T05:23:40.455Z"
+  },
+  {
+    "id": "2a77b4c2-b48e-4226-b05b-b578296d72dd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:33.644Z"
+  },
+  {
+    "id": "bb3fb1ab-524c-4983-a0aa-3b83315db851",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:48.464Z"
+  },
+  {
+    "id": "7b9bd610-e9d3-4463-8b9f-ac9a7a5ef0b3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:51.661Z"
+  },
+  {
+    "id": "2dca0faf-a003-46a0-b5b4-e22449e52773",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:51.975Z"
+  },
+  {
+    "id": "3b341dab-cc1d-4b1e-a557-f7b55aa5504f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:52.247Z"
+  },
+  {
+    "id": "c9f5a27c-6bee-4161-bdfe-716e4e4619c2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:53.170Z"
+  },
+  {
+    "id": "9bdb911d-b1a1-4ed1-a20a-baf65afd46e9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:53.577Z"
+  },
+  {
+    "id": "063e4ea9-4a36-4ec1-9000-51c8f256212c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:54.540Z"
+  },
+  {
+    "id": "8622decb-5217-4d90-aa27-357a99fdeb66",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:55.871Z"
+  },
+  {
+    "id": "57988969-a467-4c9d-9bf8-91edf215270a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:56.260Z"
+  },
+  {
+    "id": "ced8a725-206f-452e-8f19-13e112dec1bc",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:56.598Z"
+  },
+  {
+    "id": "e458149c-c733-49c1-b106-1d50d0541bbd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:56.945Z"
+  },
+  {
+    "id": "0041f7f9-c856-4ae3-81b9-88d3f26be63f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:57.261Z"
+  },
+  {
+    "id": "01c71e1b-66fd-482f-8f1e-9f6ae957b182",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:57.565Z"
+  },
+  {
+    "id": "6b374256-b7e1-48ad-837d-31b6c5015a3d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:24:59.582Z"
+  },
+  {
+    "id": "620aa6c0-42b0-445a-9edc-2fdf11d35c27",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:25:00.033Z"
+  },
+  {
+    "id": "15d8ba4e-31c6-4399-9cf6-032447e0d9ce",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-13T05:25:00.337Z"
+  },
+  {
+    "id": "b5251e89-a1e1-40d9-8d6a-04d84f4918f7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:04:49.458Z"
+  },
+  {
+    "id": "77693e28-a5f9-4478-9ef4-586a02ec48b4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:04:49.692Z"
+  },
+  {
+    "id": "37a38b00-3a34-48b6-9168-120686dc81f6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:04:55.753Z"
+  },
+  {
+    "id": "4de12960-df2f-49bc-98d2-b21c8593b2d4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:04:55.847Z"
+  },
+  {
+    "id": "572477b2-684c-4eeb-822d-6d1c6a6154a4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:05:17.204Z"
+  },
+  {
+    "id": "1d28ea45-56c0-47a7-a813-24ec298e83c4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:05:17.273Z"
+  },
+  {
+    "id": "5ad21173-1bce-4534-8bae-80ed6ae7a82b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T09:05:21.483Z"
+  },
+  {
+    "id": "6398e206-ee4c-4d55-908c-327065d54bad",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ebbee627-8707-4455-b753-758bf446a5b1",
+    "created_at": "2026-05-14T09:05:44.503Z"
+  },
+  {
+    "id": "60ece49f-67f3-4ea3-90a0-c782b619dac0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "96861f57-4652-41d5-993b-b7475ba6cdaf",
+    "created_at": "2026-05-14T09:05:54.027Z"
+  },
+  {
+    "id": "cf654636-c206-46bd-b6d5-0ce88c585168",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "54048335-db81-4297-ba38-9dcfa8d90303",
+    "created_at": "2026-05-14T09:15:59.964Z"
+  },
+  {
+    "id": "902b5ef6-7c8d-4d4a-92dd-8a39219fbe4c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T10:39:15.526Z"
+  },
+  {
+    "id": "6b30e6ee-86ec-49a4-979a-2ed553044dd2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T10:39:16.224Z"
+  },
+  {
+    "id": "0196545e-b2a5-4854-bac9-d08b7e8a44f1",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T10:40:43.907Z"
+  },
+  {
+    "id": "c24628c4-9e5b-457d-a6d1-6b4c69067c04",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T10:40:48.634Z"
+  },
+  {
+    "id": "80e15982-403e-4c85-8c31-aa8bede84651",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-14T10:40:53.720Z"
+  },
+  {
+    "id": "e8a44712-9df5-4046-966f-0061dc503882",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "c80c25a6-4636-4f48-a004-f46ab772b37f",
+    "created_at": "2026-05-14T12:01:30.023Z"
+  },
+  {
+    "id": "36de8b0f-d089-48ee-a227-06e3fe258626",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "f4f249cf-0832-410d-8c1e-b3dd876d7363",
+    "created_at": "2026-05-14T12:01:31.913Z"
+  },
+  {
+    "id": "e57286c3-020d-4baf-ab9f-34b7a07d9593",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "54048335-db81-4297-ba38-9dcfa8d90303",
+    "created_at": "2026-05-14T12:01:33.752Z"
+  },
+  {
+    "id": "6bb91f9e-0660-4788-b69b-0386f497a683",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "d924f50d-5327-4ea7-bc02-7ab87f078dc9",
+    "created_at": "2026-05-14T12:01:35.335Z"
+  },
+  {
+    "id": "5f0a745e-6740-4b64-92e9-78a4a1e0b17e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "f3fd4f6c-a4ae-4b57-9f63-08fabca69f81",
+    "created_at": "2026-05-14T12:01:36.943Z"
+  },
+  {
+    "id": "26a9dc36-64b7-44ed-a078-d5017e90544b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ecf2e98a-fcb3-4080-bb6a-739456e7cb3d",
+    "created_at": "2026-05-14T12:01:38.338Z"
+  },
+  {
+    "id": "712ed5c8-f3a8-423b-8dd7-f060d851f6c7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "2a1f9efb-b263-48df-a2a9-bf1f0adf8536",
+    "created_at": "2026-05-14T12:01:40.426Z"
+  },
+  {
+    "id": "f938cf4a-2d8d-442b-9ab9-ca236f8e56a5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "919c9041-c782-41d2-b9c1-ae111ceae0b8",
+    "created_at": "2026-05-14T12:02:17.862Z"
+  },
+  {
+    "id": "3b134b1a-8543-4757-ac9d-82b4488666f3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-15T04:58:44.170Z"
+  },
+  {
+    "id": "94d5642e-097c-4cb4-8b9a-78afd64287d6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "919c9041-c782-41d2-b9c1-ae111ceae0b8",
+    "created_at": "2026-05-15T06:06:35.429Z"
+  },
+  {
+    "id": "f2c36d8e-cf13-453d-a6c5-79a32193dbb8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "82d41fc8-8b63-4c3a-812f-f085ad075bd1",
+    "created_at": "2026-05-15T06:06:56.736Z"
+  },
+  {
+    "id": "ca262881-3669-46b3-b7da-66b0d5f8ea03",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "fd137203-d3a0-4f66-bcb6-a6eaa0c9bc9b",
+    "created_at": "2026-05-15T06:09:22.441Z"
+  },
+  {
+    "id": "5882d27a-41d5-4e91-90bf-2e188a810fc2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "82d41fc8-8b63-4c3a-812f-f085ad075bd1",
+    "created_at": "2026-05-15T06:24:21.984Z"
+  },
+  {
+    "id": "2efa4f3d-8fea-4977-92f6-8236e19d96de",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ca05a45b-9641-4e62-bc94-ac4382a5c8af",
+    "created_at": "2026-05-15T06:25:10.557Z"
+  },
+  {
+    "id": "b3dd85e1-1cd4-4032-b863-6a6d31b8b9c5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "9fe59b8a-538e-4e3b-90fb-b80344c76504",
+    "created_at": "2026-05-15T06:32:58.637Z"
+  },
+  {
+    "id": "6038d2c0-cac3-4a34-b477-31fc030063a0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "fd137203-d3a0-4f66-bcb6-a6eaa0c9bc9b",
+    "created_at": "2026-05-15T08:59:05.591Z"
+  },
+  {
+    "id": "1eacd7e1-34d7-4196-aef6-c8790e51f8ec",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "9fe59b8a-538e-4e3b-90fb-b80344c76504",
+    "created_at": "2026-05-15T08:59:29.118Z"
+  },
+  {
+    "id": "85a64c0a-450a-4276-8cb4-205d1d8f9f01",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "fd137203-d3a0-4f66-bcb6-a6eaa0c9bc9b",
+    "created_at": "2026-05-15T08:59:32.636Z"
+  },
+  {
+    "id": "e7130795-7621-4ef1-a4d0-321ade9c0f10",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "ca05a45b-9641-4e62-bc94-ac4382a5c8af",
+    "created_at": "2026-05-15T08:59:35.844Z"
+  },
+  {
+    "id": "cbcca1cb-fd5f-440c-bf4b-7bd0cfe2bb3d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "348b0e91-e5b1-45f5-8f4c-d480e38be203",
+    "created_at": "2026-05-15T09:06:40.876Z"
+  },
+  {
+    "id": "7a20fb1c-7cc7-4416-9c5a-738ae3413d09",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:46.487Z"
+  },
+  {
+    "id": "dc5a4ba2-0734-4730-8f02-3ebfd27d9091",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:47.658Z"
+  },
+  {
+    "id": "b0f14a5c-05a6-4c60-a750-850211bc3da5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:48.934Z"
+  },
+  {
+    "id": "a144cf9d-0f39-4d3c-8861-40055c4fbde0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:49.836Z"
+  },
+  {
+    "id": "957ea371-fc2c-48a0-9056-495a19198f9d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:50.867Z"
+  },
+  {
+    "id": "d966c9d7-5f41-4269-94b1-ca623294b8b5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:52.384Z"
+  },
+  {
+    "id": "df0dd7ef-27de-42be-b1c6-684b0e797a09",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T09:14:53.788Z"
+  },
+  {
+    "id": "d0e8b9c6-fbe8-4357-8ce2-7c51f32690bf",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-15T09:27:44.461Z"
+  },
+  {
+    "id": "ad31e8cd-5158-4a78-a9d5-f224ea6f7e2d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-15T09:27:45.709Z"
+  },
+  {
+    "id": "dd097cb2-0c7f-44b5-86f3-4432c2d06b3e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-15T09:27:46.884Z"
+  },
+  {
+    "id": "9b0fde84-1e91-4120-bf9b-607928ee6dcc",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "92953ae7-6985-4ea4-a290-b47a510fd833",
+    "created_at": "2026-05-15T09:28:24.600Z"
+  },
+  {
+    "id": "4392c6ae-07fd-4004-ab6a-1b2a9c7c4081",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "348b0e91-e5b1-45f5-8f4c-d480e38be203",
+    "created_at": "2026-05-15T09:29:00.605Z"
+  },
+  {
+    "id": "169e4d29-87c8-48bb-8d34-7d4c81c8005e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "348b0e91-e5b1-45f5-8f4c-d480e38be203",
+    "created_at": "2026-05-15T09:29:15.194Z"
+  },
+  {
+    "id": "1e6d3749-9e81-4e97-81db-c357a023c189",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "4b30499b-deb8-430c-baec-af8767dad7d5",
+    "created_at": "2026-05-15T09:29:21.967Z"
+  },
+  {
+    "id": "8ed6ad25-e3e2-4f7b-a576-fc0d870ccba6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "4b30499b-deb8-430c-baec-af8767dad7d5",
+    "created_at": "2026-05-15T09:42:58.105Z"
+  },
+  {
+    "id": "5c56c02c-3432-46ed-8d48-c9b64b70d7d9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T10:06:51.733Z"
+  },
+  {
+    "id": "dfbff311-1e1d-4a68-8ae1-a066cb84b5de",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-15T14:31:58.426Z"
+  },
+  {
+    "id": "4f0425bc-6c85-451c-a750-4712cdc416f3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "92953ae7-6985-4ea4-a290-b47a510fd833",
+    "created_at": "2026-05-15T14:46:33.329Z"
+  },
+  {
+    "id": "190d4826-61c2-4a5d-8092-42e74835ce46",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "cc2ad21b-84f1-4227-95c7-78054e633121",
+    "created_at": "2026-05-15T14:46:40.740Z"
+  },
+  {
+    "id": "64515b49-d21f-4bd0-9e19-88de675da138",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-15T14:47:20.038Z"
+  },
+  {
+    "id": "db0ee964-1323-48ee-859a-6e953b7e7cb0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "0335d2c1-1f4e-4a9e-aff8-806023a91dc5",
+    "created_at": "2026-05-16T07:41:33.278Z"
+  },
+  {
+    "id": "bfcbb8f2-a431-4982-81b4-1386d4566292",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "0a857e02-5f0b-4c49-ad35-9f550de91b62",
+    "created_at": "2026-05-16T07:41:38.264Z"
+  },
+  {
+    "id": "3377acf1-ae1d-4b1b-b4f2-a41da6e578e7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "038553ee-80b4-4fe6-9c4f-50786dc4b501",
+    "created_at": "2026-05-16T07:41:39.812Z"
+  },
+  {
+    "id": "854f6a7f-4e76-4b8a-b6dc-4b62c233a67f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-16T07:42:33.392Z"
+  },
+  {
+    "id": "5f818833-d377-4286-b45a-49d7d01a0722",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-16T07:42:37.079Z"
+  },
+  {
+    "id": "4d4c6832-f3cf-43f2-97e2-e53ef3486957",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-16T07:43:19.341Z"
+  },
+  {
+    "id": "280c00f8-2885-460f-ae02-d4f651a6141a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-16T07:43:26.615Z"
+  },
+  {
+    "id": "3a5b0a8a-5926-49c6-823d-c0f88ac4d47e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-16T07:43:34.063Z"
+  },
+  {
+    "id": "08963c50-6d93-4272-91c1-7606cfe72d92",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-16T07:43:44.402Z"
+  },
+  {
+    "id": "17396559-785e-4302-bfa7-69e2bec3ab4d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-16T07:43:51.232Z"
+  },
+  {
+    "id": "b264af33-a5d4-4548-b0c7-68c02984b0dd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-16T07:43:57.575Z"
+  },
+  {
+    "id": "49725277-52c3-459c-859b-80600df75c84",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-16T07:44:02.739Z"
+  },
+  {
+    "id": "664a228e-bdca-4432-99b8-80e4071adbb1",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-16T07:44:12.056Z"
+  },
+  {
+    "id": "80a3e017-3ed0-4b70-ade1-e98743e24c90",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-16T07:44:18.006Z"
+  },
+  {
+    "id": "2fdc1d3c-6e7c-4d0c-ae5a-cc842abbd27a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-16T07:44:23.195Z"
+  },
+  {
+    "id": "0fd5f34c-bbd2-468f-8ab9-6bcec2a19e6a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-16T07:44:25.698Z"
+  },
+  {
+    "id": "f2924488-3a48-4680-af84-63ee6a53e62b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-16T07:44:25.769Z"
+  },
+  {
+    "id": "ade1116c-9e0f-486d-abc2-8565228fedd6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-16T07:44:25.797Z"
+  },
+  {
+    "id": "2caa3d93-c6a1-4e3c-8e69-7f0f2a2aac89",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-16T07:44:25.823Z"
+  },
+  {
+    "id": "5e71e389-2e01-41b8-97bc-cc8db9eb5126",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-16T07:44:25.850Z"
+  },
+  {
+    "id": "bf53ad5b-a136-4c87-a2ab-c2d0d57edc26",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-16T07:44:25.876Z"
+  },
+  {
+    "id": "28dbb72d-0fc9-429b-ba06-eed8eb2f8029",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-16T07:44:25.903Z"
+  },
+  {
+    "id": "9496c540-0302-44f8-b20e-c1a35aa8105c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-16T07:44:25.939Z"
+  },
+  {
+    "id": "556285e7-2017-4b6f-9317-f40a23c6ad1c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-16T07:46:27.098Z"
+  },
+  {
+    "id": "96e7a7ad-ef62-410a-a4bf-7f13cdea3614",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-16T07:47:09.987Z"
+  },
+  {
+    "id": "6ba1cf12-9e1f-4fda-8845-f80773c70a3a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-16T07:47:32.970Z"
+  },
+  {
+    "id": "2c241f8e-0e54-48c3-aab4-f3d1d624e21a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-16T07:47:54.196Z"
+  },
+  {
+    "id": "59206398-b410-4d7b-8ce1-3e02a02e211f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-16T07:48:11.104Z"
+  },
+  {
+    "id": "703aa69e-588d-475e-b729-79a1cc24f5e3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-16T07:48:27.093Z"
+  },
+  {
+    "id": "07e5df13-8b10-4991-a095-64e8f4ecebf8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-16T07:48:44.110Z"
+  },
+  {
+    "id": "56e5a1ab-bccd-495a-b437-53a94f0eaf80",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-16T07:48:58.009Z"
+  },
+  {
+    "id": "a4b89c10-3750-4f95-bbbc-e7640407370a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-16T07:49:18.640Z"
+  },
+  {
+    "id": "992d1aa8-982f-475c-90ed-5bde1f468415",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-16T07:49:33.046Z"
+  },
+  {
+    "id": "a4ec4961-138c-469f-9d69-fcefbd68d559",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-16T08:06:50.404Z"
+  },
+  {
+    "id": "2cbbaed8-6d8d-4fbc-80ff-6c3644adf62b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-16T08:07:00.779Z"
+  },
+  {
+    "id": "ccca7a3a-2c05-492c-9651-d67868b320c3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-16T08:17:49.646Z"
+  },
+  {
+    "id": "76bc15bb-08b0-462b-9492-375062b016b4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-16T10:05:07.306Z"
+  },
+  {
+    "id": "4ab687ab-9606-4405-b5af-e3696fac2651",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Cursor/3.4.20 Chrome/142.0.7444.265 Electron/39.8.1 Safari/537.36",
+    "created_at": "2026-05-17T18:29:25.789Z"
+  },
+  {
+    "id": "43270170-ff02-4739-bcab-56aad73f1b69",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    "created_at": "2026-05-17T18:29:42.083Z"
+  },
+  {
+    "id": "e6e45868-c1f2-45d2-aa48-2d0f85c78eab",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-17T19:06:59.942Z"
+  },
+  {
+    "id": "40bc3962-65ee-4a86-be53-2959aef19233",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    "created_at": "2026-05-17T19:17:13.638Z"
+  },
+  {
+    "id": "569c0041-1530-4899-ae9c-e1cdbdb71c7a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    "created_at": "2026-05-17T19:51:42.191Z"
+  },
+  {
+    "id": "2c43a605-c6f2-4d21-957d-7faa86eb952a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "e87dc97c-d597-4832-8add-fd0c8a02a51a",
+    "created_at": "2026-05-17T21:25:51.032Z"
+  },
+  {
+    "id": "eb0ec9e4-37ed-4cdd-bd7e-d7e5dc0afbbb",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "e87dc97c-d597-4832-8add-fd0c8a02a51a",
+    "created_at": "2026-05-17T21:47:58.206Z"
+  },
+  {
+    "id": "2374094b-98ca-42e1-a34b-69d19c9773fb",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-17T21:48:42.980Z"
+  },
+  {
+    "id": "4aa3f51b-311c-4fe8-8741-48b9c0a16ede",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-17T21:48:44.995Z"
+  },
+  {
+    "id": "9ce9949d-c315-4f77-b28f-3caa00fd9b94",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-17T21:48:47.593Z"
+  },
+  {
+    "id": "a8250c11-2dfa-4109-a916-651bc705dafd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-17T21:48:50.134Z"
+  },
+  {
+    "id": "60488976-3039-4abc-a512-55cf53ecf2e4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-17T21:48:52.897Z"
+  },
+  {
+    "id": "c0dc3698-5e51-4353-8e0f-5bffb5efdc74",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-20T14:44:42.741Z"
+  },
+  {
+    "id": "aea98f82-c2c8-499f-9c42-0b809e363e4a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "1b55bafe-7c35-4320-8395-3877093deddb",
+    "created_at": "2026-05-20T16:01:46.302Z"
+  },
+  {
+    "id": "ad4a86ca-75d2-4db2-b8ad-fbb23fa1cbf5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "1b55bafe-7c35-4320-8395-3877093deddb",
+    "created_at": "2026-05-20T16:33:53.450Z"
+  },
+  {
+    "id": "1cd05d87-084f-4772-aec1-982b2c3292ea",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "e87dc97c-d597-4832-8add-fd0c8a02a51a",
+    "created_at": "2026-05-20T16:33:56.240Z"
+  },
+  {
+    "id": "83ddefea-55ab-456e-b101-e5c9cb6def98",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建用户",
+    "target_type": "user",
+    "target_id": "f8f1e647-6140-4169-974d-358ced016d7b",
+    "created_at": "2026-05-20T16:34:17.020Z"
+  },
+  {
+    "id": "5b5c8242-6619-494d-a06e-9dd0c9d3b1fd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "修改用户分组",
+    "target_type": "user",
+    "target_id": "f8f1e647-6140-4169-974d-358ced016d7b",
+    "created_at": "2026-05-20T16:42:22.244Z"
+  },
+  {
+    "id": "c0b15855-7454-4640-abb8-a3ec10770ff1",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "a524d69b-9349-46e7-8ca3-bd52e493164d",
+    "created_at": "2026-05-20T16:49:19.494Z"
+  },
+  {
+    "id": "4e149b80-87b9-4c1f-84ed-14c75a825d9b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "c2681288-4903-419f-8bb0-6779a5903657",
+    "created_at": "2026-05-20T16:49:37.043Z"
+  },
+  {
+    "id": "ea765918-e2be-40f1-b758-b2bd5dce6683",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    "created_at": "2026-05-20T18:32:28.617Z"
+  },
+  {
+    "id": "b316b1a3-42db-4297-b299-5636871da34e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-20T18:33:30.910Z"
+  },
+  {
+    "id": "7248f682-b36d-4765-be32-83ff41fbd54c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "4f4dec3f-7b9b-46f8-afb3-4d08c71a699c",
+    "created_at": "2026-05-20T18:37:33.594Z"
+  },
+  {
+    "id": "d39a0f80-d2a4-4691-b3a5-73619907993d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-20T18:51:58.189Z"
+  },
+  {
+    "id": "bf4aa620-08ab-4fc8-81ec-4da2e4ee1e2c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-20T19:09:31.035Z"
+  },
+  {
+    "id": "763643b1-91bd-46bb-b00e-47789af5c639",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "description",
+    "created_at": "2026-05-20T19:18:14.266Z"
+  },
+  {
+    "id": "10bc36db-8dfe-4985-b34e-f07cc329f709",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "4f4dec3f-7b9b-46f8-afb3-4d08c71a699c",
+    "created_at": "2026-05-20T19:18:20.599Z"
+  },
+  {
+    "id": "555d5d21-7085-4519-87bc-6bd280b0d4df",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-21T05:44:17.698Z"
+  },
+  {
+    "id": "2aa76d8b-0752-4fef-b351-2eeca804cead",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Qoder/1.1.1 Chrome/138.0.7204.251 Electron/37.7.0 Safari/537.36",
+    "created_at": "2026-05-21T07:11:52.052Z"
+  },
+  {
+    "id": "181554f3-64fb-4ebe-b4a5-b6f8974c1db2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Qoder/1.1.1 Chrome/138.0.7204.251 Electron/37.7.0 Safari/537.36",
+    "created_at": "2026-05-21T07:11:52.209Z"
+  },
+  {
+    "id": "daba58ff-9a8e-497d-b36b-3b16994de4f6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "copyright",
+    "created_at": "2026-05-21T07:34:50.090Z"
+  },
+  {
+    "id": "8ae941cb-79ef-4562-a970-b2063be4c739",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "069d1baf-bbcc-4b78-8510-3c6d5b8c66b9",
+    "created_at": "2026-05-21T08:36:51.397Z"
+  },
+  {
+    "id": "7d9d2455-a429-49cb-b4b4-138da931e62c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "软删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "069d1baf-bbcc-4b78-8510-3c6d5b8c66b9",
+    "created_at": "2026-05-21T08:36:54.876Z"
+  },
+  {
+    "id": "13050e69-7c3d-43f8-8a06-98ad142d5e57",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "quantity",
+    "created_at": "2026-05-21T09:22:01.285Z"
+  },
+  {
+    "id": "7a203f7e-af6f-4d0b-9435-adaa347c64a5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "a524d69b-9349-46e7-8ca3-bd52e493164d",
+    "created_at": "2026-05-21T09:25:01.485Z"
+  },
+  {
+    "id": "5e4281f1-a14d-410d-98f8-6ab4c6e8246a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除剧目",
+    "target_type": "drama",
+    "target_id": "c2681288-4903-419f-8bb0-6779a5903657",
+    "created_at": "2026-05-21T09:25:03.062Z"
+  },
+  {
+    "id": "42615b23-2a78-4d11-b892-e2ccf54dbd0f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "description",
+    "created_at": "2026-05-21T10:02:57.652Z"
+  },
+  {
+    "id": "1a85b057-24a4-4220-9577-ed9d7eb1ea4b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "copyright",
+    "created_at": "2026-05-21T10:03:04.521Z"
+  },
+  {
+    "id": "ef66a241-09db-42cf-8d89-57d7d238a7cd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "description",
+    "created_at": "2026-05-21T10:03:09.976Z"
+  },
+  {
+    "id": "78e0599c-4c8c-4fd5-84a1-64602763a564",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "copyright",
+    "created_at": "2026-05-21T10:03:12.165Z"
+  },
+  {
+    "id": "e902b38a-3324-4220-8f7e-4dd2f0c8f3ce",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "description",
+    "created_at": "2026-05-21T10:09:13.736Z"
+  },
+  {
+    "id": "afa6ee07-0d3f-4794-b670-ae031411f7c7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "copyright",
+    "created_at": "2026-05-21T10:09:16.266Z"
+  },
+  {
+    "id": "e03808dc-b6ff-42cc-9e29-c6977dd8f56e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "bba48a6a-c69b-4a02-891f-2e37aa3bb506",
+    "created_at": "2026-05-21T10:15:33.807Z"
+  },
+  {
+    "id": "3406fde6-b1bc-4d50-97de-ada4aa9db05b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:16:00.841Z"
+  },
+  {
+    "id": "1248ae26-b7ba-4f92-a52d-fae6f17067e4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:16:06.175Z"
+  },
+  {
+    "id": "e8f9dc02-13c3-41d1-935f-c7907d20dfe5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:24:28.051Z"
+  },
+  {
+    "id": "ea04bf4b-895b-48aa-9676-5ca339357eb5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-21T10:24:33.974Z"
+  },
+  {
+    "id": "9c5dddea-6130-4a96-a1ae-1c485999559b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:25:24.602Z"
+  },
+  {
+    "id": "b5108258-77dd-4f3d-8726-a4df93be86ea",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:26:03.137Z"
+  },
+  {
+    "id": "a980ccad-c53d-4352-8197-e7fd71419af7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:26:13.285Z"
+  },
+  {
+    "id": "75d2923e-84b0-463a-be34-42059a863c47",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-21T10:26:22.569Z"
+  },
+  {
+    "id": "b5c97ca7-29fe-4094-bc5b-e82ebfac1ce8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "bba48a6a-c69b-4a02-891f-2e37aa3bb506",
+    "created_at": "2026-05-21T10:26:41.851Z"
+  },
+  {
+    "id": "84904b1d-baa1-4cff-b71b-d614536c7890",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "27fb4465-7cbd-4681-85c3-41c0ef773b3a",
+    "created_at": "2026-05-21T10:26:47.852Z"
+  },
+  {
+    "id": "01c206c8-1b6e-4236-a91d-df4015e19158",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:27:04.307Z"
+  },
+  {
+    "id": "462cb632-ddae-40a0-af59-0148ed43ebe6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "27fb4465-7cbd-4681-85c3-41c0ef773b3a",
+    "created_at": "2026-05-21T10:35:53.362Z"
+  },
+  {
+    "id": "9825a0be-dcd7-4593-8dea-2806adf4c1de",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "97543447-9b42-42a3-aec6-97e6c6477cd9",
+    "created_at": "2026-05-21T10:35:58.939Z"
+  },
+  {
+    "id": "320ef1b0-96cb-402b-bc21-f4b9c75f7e24",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T10:36:16.445Z"
+  },
+  {
+    "id": "fe2c027d-b40c-4142-86b6-9e6bad454d65",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Qoder/1.2.1 Chrome/138.0.7204.251 Electron/37.7.0 Safari/537.36",
+    "created_at": "2026-05-21T11:41:32.817Z"
+  },
+  {
+    "id": "6902e3c2-0fc2-4915-aa3d-f02d30991812",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-21T11:42:04.169Z"
+  },
+  {
+    "id": "7e3c6bed-545f-4f5b-8f57-3d251e838892",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "d68100cd-37cc-4ebb-8921-edbb1d91594a",
+    "created_at": "2026-05-21T11:42:31.355Z"
+  },
+  {
+    "id": "d80cb849-f34c-4cf1-8552-462e0afb534b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "97543447-9b42-42a3-aec6-97e6c6477cd9",
+    "created_at": "2026-05-21T11:43:25.779Z"
+  },
+  {
+    "id": "502f244a-d8a3-4877-86f1-8c207d2a4686",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-21T11:56:50.195Z"
+  },
+  {
+    "id": "e33eb058-ac79-453c-a306-653f3cace4af",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-21T11:56:54.549Z"
+  },
+  {
+    "id": "35bbebc3-c3eb-4f44-baba-b6614fd38b8a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-21T11:57:00.615Z"
+  },
+  {
+    "id": "8974ffc5-a0eb-4f4a-9986-9f7252fdea33",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "d68100cd-37cc-4ebb-8921-edbb1d91594a",
+    "created_at": "2026-05-21T12:22:24.368Z"
+  },
+  {
+    "id": "77f730bb-4bd9-4c81-a769-2cdbabd53d69",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-21T12:35:56.755Z"
+  },
+  {
+    "id": "39cd343b-5023-4cd1-ab77-b534c2d2ec8f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-21T12:36:17.722Z"
+  },
+  {
+    "id": "8a587787-7671-43c8-9269-372f409cb203",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0",
+    "created_at": "2026-05-21T19:38:25.408Z"
+  },
+  {
+    "id": "6c23e009-9a1b-449d-869b-c750f5967fd4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-21T19:55:35.630Z"
+  },
+  {
+    "id": "f2898e68-594a-44d6-8d56-9ba71ed68958",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::ffff:127.0.0.1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) TraeCN/1.107.1 Chrome/142.0.7444.235 Electron/39.2.7 Safari/537.36",
+    "created_at": "2026-05-21T20:30:45.613Z"
+  },
+  {
+    "id": "e31df002-5c15-4e5f-9364-dcabe5760c89",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T08:09:31.911Z"
+  },
+  {
+    "id": "5d760b7f-e725-47a4-9706-c84d62e34f6a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T08:25:45.657Z"
+  },
+  {
+    "id": "b3a7de9d-83ba-406d-b370-0aeb6a57689d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T08:25:48.810Z"
+  },
+  {
+    "id": "e274c83c-53c1-4c6f-9f36-eb1f534665c8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T08:26:01.279Z"
+  },
+  {
+    "id": "868a0a1c-5211-41a8-b12e-cdeeec212916",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:21:50.917Z"
+  },
+  {
+    "id": "d1c51028-828f-4737-bf51-17f30ab73ad4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:25:52.759Z"
+  },
+  {
+    "id": "be46e000-8c14-4a94-86f5-9c5be0a8b110",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "862071d9-716e-44e0-9682-6f6375a52f98",
+    "created_at": "2026-05-25T10:26:29.168Z"
+  },
+  {
+    "id": "5d5cfdcd-3a63-4af5-a5a3-42f0b5996df4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:27:05.576Z"
+  },
+  {
+    "id": "54f129b4-b595-41f3-81f6-29622702c7dd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:27:07.965Z"
+  },
+  {
+    "id": "6bbb9101-6030-4f97-916b-f987b1d14f95",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:27:11.498Z"
+  },
+  {
+    "id": "bc45a530-f859-4642-a916-0f0d48c283ef",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-25T10:36:22.420Z"
+  },
+  {
+    "id": "d5bd8f3f-0045-4847-8c0a-6d7b3b7f4848",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-25T10:56:32.040Z"
+  },
+  {
+    "id": "fe4c8a8d-9470-474b-8dfd-f361323aba3c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-25T10:56:34.909Z"
+  },
+  {
+    "id": "3d975186-ed2a-4368-989b-35b573bce060",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-25T10:56:37.932Z"
+  },
+  {
+    "id": "c234e111-93a2-4560-a423-bbe3184a5712",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "quantity",
+    "created_at": "2026-05-25T10:57:46.903Z"
+  },
+  {
+    "id": "a0709c49-9bd7-4be3-9921-ac2b7b973be6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "862071d9-716e-44e0-9682-6f6375a52f98",
+    "created_at": "2026-05-25T10:57:48.493Z"
+  },
+  {
+    "id": "fb3ffb6b-053a-4f14-9f00-06f8aa703216",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "cc2ad21b-84f1-4227-95c7-78054e633121",
+    "created_at": "2026-05-25T10:57:58.690Z"
+  },
+  {
+    "id": "ae51955d-15c6-4d2a-a16a-4420ffde3f7e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "12b96aaa-aa59-487f-88be-87e6c808f544",
+    "created_at": "2026-05-25T10:58:07.119Z"
+  },
+  {
+    "id": "b398d557-0a48-44b2-82d3-ee050bda4ce9",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:58:17.699Z"
+  },
+  {
+    "id": "e17f680b-acfd-4c13-a7de-4dda090b3534",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:58:27.600Z"
+  },
+  {
+    "id": "5eab8f57-ef44-4458-a6aa-ab339ab0309a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-25T10:58:30.433Z"
+  },
+  {
+    "id": "d25430f6-1fe6-4a5e-b2ad-6169ff231fc8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建用户",
+    "target_type": "user",
+    "target_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "created_at": "2026-05-25T10:58:52.055Z"
+  },
+  {
+    "id": "86eef985-fb4d-4814-9d1a-df7007fb7258",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:58:57.007Z"
+  },
+  {
+    "id": "73844698-9db4-458b-9b06-ccffb305b52f",
+    "user_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:59:01.799Z"
+  },
+  {
+    "id": "bda3da8e-1e03-448b-9aa1-a81fa76f1c5d",
+    "user_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:59:15.698Z"
+  },
+  {
+    "id": "372c422e-bd0d-4a96-b783-995c2ea72cc2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:59:18.075Z"
+  },
+  {
+    "id": "8dd24ac1-0f73-4efe-858f-5417b3ba05a8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新用户",
+    "target_type": "user",
+    "target_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "created_at": "2026-05-25T10:59:23.614Z"
+  },
+  {
+    "id": "366dd47a-04ce-491c-acc0-1e2d1f63f941",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "修改用户角色",
+    "target_type": "user",
+    "target_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "created_at": "2026-05-25T10:59:26.081Z"
+  },
+  {
+    "id": "4ad722fe-854d-485c-a274-7c8b77fb7ccc",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "修改用户分组",
+    "target_type": "user",
+    "target_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "created_at": "2026-05-25T10:59:31.939Z"
+  },
+  {
+    "id": "beaec67d-bb41-429a-9f17-5c59d8fb5752",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:59:35.377Z"
+  },
+  {
+    "id": "de9a3752-d744-4854-ab99-755a13d74d44",
+    "user_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T10:59:42.260Z"
+  },
+  {
+    "id": "303d018b-eb84-45fb-a95d-badfc296bcf5",
+    "user_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T11:00:23.493Z"
+  },
+  {
+    "id": "3b02a4b1-922a-48d2-8130-933c4d1d237b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-25T11:00:26.805Z"
+  },
+  {
+    "id": "83697983-f8be-4046-aa4b-f423b9487ede",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "修改用户角色",
+    "target_type": "user",
+    "target_id": "4fd81861-734c-46a7-8dd6-64ef69f01a4a",
+    "created_at": "2026-05-25T11:00:42.998Z"
+  },
+  {
+    "id": "bb25bbfe-e51c-4412-82c1-48d5fdedaa2d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T03:29:12.052Z"
+  },
+  {
+    "id": "bc3eea10-c64a-407c-8838-9be44f0f6059",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "f6141476-614e-4cde-b875-d388d856dbf0",
+    "created_at": "2026-05-26T07:24:56.856Z"
+  },
+  {
+    "id": "1eefc697-881c-44d5-b26f-0fdda24895fc",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T09:32:41.194Z"
+  },
+  {
+    "id": "51051778-b3d3-4d8b-8b42-14270166bed0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T09:32:42.183Z"
+  },
+  {
+    "id": "432c743b-e1d8-4da9-ab47-a8e4958ff02f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T09:33:34.892Z"
+  },
+  {
+    "id": "26bf9f27-ce10-4e36-9e7e-2c6b73e46ecc",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T09:35:25.112Z"
+  },
+  {
+    "id": "bc8e3241-0b1d-4059-8e2b-4035ebf75f4d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T09:35:28.978Z"
+  },
+  {
+    "id": "b0451221-abfc-405a-ba8f-6c694f04270c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T10:28:32.958Z"
+  },
+  {
+    "id": "95b7c883-7415-4be5-9427-a6e7a7eae851",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "a1e72688-ce18-4ea0-a32b-5b1209092f0a",
+    "created_at": "2026-05-26T10:57:07.353Z"
+  },
+  {
+    "id": "16fbc1f5-cf52-45aa-956d-74ec123f4508",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "a1e72688-ce18-4ea0-a32b-5b1209092f0a",
+    "created_at": "2026-05-26T10:57:42.664Z"
+  },
+  {
+    "id": "ce994f5f-0b73-4f8c-8e2d-71b894aefa14",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T11:15:51.493Z"
+  },
+  {
+    "id": "63bd3071-afaa-4a42-b7d7-31e49340618a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T11:15:55.555Z"
+  },
+  {
+    "id": "2a677341-1d87-4932-b2b6-9b8200e10846",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登出",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T18:05:47.396Z"
+  },
+  {
+    "id": "1d8970a3-07db-47c2-8801-433c21275e94",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-26T18:05:49.477Z"
+  },
+  {
+    "id": "d45fb33c-9996-4533-ab90-de2e488bccdd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建版权方",
+    "target_type": "copyright",
+    "target_id": "e53335ce-b8d0-4cbf-a80a-7b182ea707c8",
+    "created_at": "2026-05-26T18:07:32.510Z"
+  },
+  {
+    "id": "56f9606b-a2fb-48b6-a112-0c64ced1ddb7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T18:07:44.208Z"
+  },
+  {
+    "id": "a9ac714d-4d7a-499d-a70b-23047edd104c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T18:07:49.529Z"
+  },
+  {
+    "id": "48f0638d-3091-4e49-bc33-ebfb2e338873",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-26T18:07:56.089Z"
+  },
+  {
+    "id": "0b673b26-c38c-42a7-a560-a6aedee02807",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "删除字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "a1e72688-ce18-4ea0-a32b-5b1209092f0a",
+    "created_at": "2026-05-26T18:08:02.489Z"
+  },
+  {
+    "id": "2ec7fab1-89c6-4489-ad7b-6ef62cc71338",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:24:10.952Z"
+  },
+  {
+    "id": "f3f8e056-ff83-4b06-85b0-6bb39a8bc2e6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建字段模板",
+    "target_type": "fieldTemplate",
+    "target_id": "c703923f-f82a-4736-8d0c-bf22dd2fc8dc",
+    "created_at": "2026-05-27T11:28:48.932Z"
+  },
+  {
+    "id": "9ba8f8d2-bca6-4921-8cd9-86e0eb5781a7",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:28:59.660Z"
+  },
+  {
+    "id": "7b2194ac-aff9-48dc-9af9-cac47973ada4",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:00.038Z"
+  },
+  {
+    "id": "ac7dc289-6537-4c4d-bc8d-01de29d03c74",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:00.240Z"
+  },
+  {
+    "id": "ba5b83fb-a347-40a7-9fee-b0e5f6443f4a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:01.760Z"
+  },
+  {
+    "id": "ee9f75bf-a1ba-4e96-ae49-c378a1b910ff",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:09.275Z"
+  },
+  {
+    "id": "4bb30cae-e560-4f6b-9d12-969e14974cfd",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:09.950Z"
+  },
+  {
+    "id": "569c6ba6-ec57-42a8-a556-32a627702990",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:10.558Z"
+  },
+  {
+    "id": "2353fd66-732c-4954-92ef-8c3004213d67",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:12.523Z"
+  },
+  {
+    "id": "317251f7-c48d-4376-bc9c-8eabf1c2005b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:13.201Z"
+  },
+  {
+    "id": "77b2bba5-5a8a-44fc-8595-94a97f0e88de",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:13.359Z"
+  },
+  {
+    "id": "da7f3f78-532e-4463-a8f5-37400b76c769",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:29:13.535Z"
+  },
+  {
+    "id": "dbd2f7cc-6789-45e8-9a1e-1635c8ae3811",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T11:59:04.279Z"
+  },
+  {
+    "id": "f236a05d-f733-405e-8eab-656ede82b48d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T12:05:02.151Z"
+  },
+  {
+    "id": "bd4759e3-0cd4-4f29-bef3-de85ef3b968a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-27T12:05:32.022Z"
+  },
+  {
+    "id": "efa4b889-507a-45a5-8552-a2bd9648547c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-27T12:11:57.855Z"
+  },
+  {
+    "id": "b3a0877c-49aa-43b2-ac5b-35f1630b974f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-27T12:32:50.636Z"
+  },
+  {
+    "id": "b9e700c5-f9b7-45cf-a124-c7b912799052",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-27T12:32:53.625Z"
+  },
+  {
+    "id": "eb50d32d-964e-4e1e-bc64-d5a97bb76e64",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-27T12:33:01.760Z"
+  },
+  {
+    "id": "7cf3a0f2-f410-4b25-94ec-6ddda4d0112a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-27T12:33:29.168Z"
+  },
+  {
+    "id": "6a9b7988-351f-46ea-8c94-d1bbd70962ff",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-27T12:33:33.400Z"
+  },
+  {
+    "id": "dbad4df6-6836-4fe6-937f-0061fd6d0b8e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-27T12:33:38.077Z"
+  },
+  {
+    "id": "258a3e0d-765e-4b41-a44a-542e21af8883",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-27T12:33:49.080Z"
+  },
+  {
+    "id": "63f9b256-e8fa-447c-950d-0df81122cc41",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-27T12:34:08.308Z"
+  },
+  {
+    "id": "36e9a613-0482-4fe3-9590-56515ccbe68a",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-27T12:36:46.421Z"
+  },
+  {
+    "id": "599ddeb1-75f1-46b9-91eb-e803d02d1a4c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-27T12:36:49.277Z"
+  },
+  {
+    "id": "f5497267-ff25-481f-baac-f30bce7e70ea",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-27T12:36:55.447Z"
+  },
+  {
+    "id": "5c17413e-b379-484a-87e9-d4b91a6b7981",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-27T12:36:57.967Z"
+  },
+  {
+    "id": "1fa68ac1-c68f-4977-91f0-dd0b87505ba0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-27T12:41:51.813Z"
+  },
+  {
+    "id": "6c978252-72a2-4a17-96da-0f41c4acede8",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新剧目",
+    "target_type": "drama",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-27T12:43:29.255Z"
+  },
+  {
+    "id": "e82c42c3-9f79-486c-b75a-c96023248c83",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "创建剧目",
+    "target_type": "drama",
+    "target_id": "05a8c4b7-a627-41ca-8899-33688f6a296c",
+    "created_at": "2026-05-27T12:45:36.292Z"
+  },
+  {
+    "id": "20aad959-7071-4775-8148-194ef366b3c6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "curl/8.13.0",
+    "created_at": "2026-05-28T09:04:34.532Z"
+  },
+  {
+    "id": "d69b3c8c-8e1a-438c-8185-3b41c12d266c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "created_at": "2026-05-28T09:10:44.784Z"
+  },
+  {
+    "id": "dcc5a5ae-d5ef-4189-ac48-b87bc5f78922",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "curl/8.13.0",
+    "created_at": "2026-05-28T09:31:13.859Z"
+  },
+  {
+    "id": "3743bc9e-3ad1-40cf-be8e-eb986e246c48",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "curl/8.13.0",
+    "created_at": "2026-05-28T11:05:48.545Z"
+  },
+  {
+    "id": "f307396c-481d-42f7-b89e-92263e688948",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "登录",
+    "target_type": "auth",
+    "ip_address": "::1",
+    "user_agent": "curl/8.13.0",
+    "created_at": "2026-05-28T11:05:53.318Z"
+  },
+  {
+    "id": "e58e46b3-e6ec-4e61-afc8-f26971547200",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:00:52.524Z"
+  },
+  {
+    "id": "e1cac519-0175-4529-bfe7-652d70e556df",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:00:54.598Z"
+  },
+  {
+    "id": "411206f3-c725-446a-bd49-c81f84aefaa2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-28T12:00:54.622Z"
+  },
+  {
+    "id": "45bcaf8a-9aad-4cdb-86ab-663cc85fb5c3",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-28T12:00:54.663Z"
+  },
+  {
+    "id": "30d0f563-79bd-4ae7-af06-4396738eb35b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-28T12:01:05.463Z"
+  },
+  {
+    "id": "72fdf756-0efc-4771-91ef-7e40a9fb2652",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:01:05.499Z"
+  },
+  {
+    "id": "d6d89080-a3ff-4ec0-86ff-c1e6b94c6e52",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:01:05.528Z"
+  },
+  {
+    "id": "3a6335ea-abd5-448c-83db-9b5f2206a6c6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-28T12:01:19.410Z"
+  },
+  {
+    "id": "d25f9627-ac82-426d-9dbb-491ac8b301d6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:01:19.428Z"
+  },
+  {
+    "id": "ff322452-f9cb-4cb3-b052-0b9593091405",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:01:19.448Z"
+  },
+  {
+    "id": "f4e6e8b2-03d7-49b5-99f1-a13f36779869",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-28T12:01:31.132Z"
+  },
+  {
+    "id": "8aed2678-5701-4b43-b21a-b3159525a849",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-28T12:01:34.124Z"
+  },
+  {
+    "id": "759abe6d-e037-444d-9c78-aa6be0082238",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-28T12:01:35.900Z"
+  },
+  {
+    "id": "3947473b-d2fe-4e68-8e7f-c5027d088563",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:01:38.589Z"
+  },
+  {
+    "id": "09c00d56-d204-4077-83c1-5bba5dd3728f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-28T12:03:52.399Z"
+  },
+  {
+    "id": "415c1ba7-57b0-46be-9d0d-fa8caedac478",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-28T12:03:55.139Z"
+  },
+  {
+    "id": "68e89da0-0e6c-4b91-8438-7a0f4df69f32",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-28T12:04:00.022Z"
+  },
+  {
+    "id": "49be7dee-9b8f-469a-92c4-ad84edd89713",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-28T12:08:17.353Z"
+  },
+  {
+    "id": "e6740157-a281-4db1-bf2a-b4f913578b18",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:08:19.029Z"
+  },
+  {
+    "id": "90175a53-64a6-429f-b8af-6eadbdeb2b71",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:08:21.178Z"
+  },
+  {
+    "id": "c7960d54-73aa-47ce-8f4f-daaf579137f2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:08:23.116Z"
+  },
+  {
+    "id": "c90b09f9-9b37-4051-8099-e62342eda297",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:08:25.188Z"
+  },
+  {
+    "id": "20424190-9245-4370-b91d-63a84562dd86",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-28T12:16:42.280Z"
+  },
+  {
+    "id": "f23b1baa-4dd9-4f68-94c5-5fd41e24ddff",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "00f6e295-93dd-4d9c-a230-35c495538461",
+    "created_at": "2026-05-28T12:16:48.707Z"
+  },
+  {
+    "id": "9de3b13c-a902-4c14-86e3-7584e9fb79b6",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:16:52.406Z"
+  },
+  {
+    "id": "8a7df740-f051-4cf3-a366-160ead76ac4c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:16:55.228Z"
+  },
+  {
+    "id": "dc76f1d5-6ec1-47d4-ba31-faf09d5257d5",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "264909e9-29c3-4e9b-b27e-a463c2142e3a",
+    "created_at": "2026-05-28T12:18:43.081Z"
+  },
+  {
+    "id": "0b1a9c61-d988-4f75-9629-fc39504035a0",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "d6009f61-19c2-441f-9cb3-a8b3be73dfe3",
+    "created_at": "2026-05-28T12:18:43.112Z"
+  },
+  {
+    "id": "003c6bf4-2fbc-445b-a0bb-77a5516e584e",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "3721241d-f24b-493b-9f04-f05f040616a7",
+    "created_at": "2026-05-28T12:18:43.141Z"
+  },
+  {
+    "id": "7c81e55c-0c9e-4fc1-865a-7bac7a924a91",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "8489651a-879a-4297-9a18-aa883dd8e79a",
+    "created_at": "2026-05-28T12:18:43.171Z"
+  },
+  {
+    "id": "5c5f15a9-8d20-46ae-9086-cc83c4adcb34",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e660adfd-e30d-425b-aef2-9cac3047523b",
+    "created_at": "2026-05-28T12:18:45.954Z"
+  },
+  {
+    "id": "4dfd1ddf-2f4a-42df-93f7-880cee766c28",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:18:45.989Z"
+  },
+  {
+    "id": "ff248c76-d3ce-4a53-888d-5b79eba6e49b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:18:46.024Z"
+  },
+  {
+    "id": "2fb3b2e2-ca81-4c1f-bfad-6d38be39529f",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-28T12:18:46.062Z"
+  },
+  {
+    "id": "dc09b518-3705-436a-89c4-d22a33f93981",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:19:08.665Z"
+  },
+  {
+    "id": "5bad4ff5-45ea-406d-8633-1d3122c16705",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:19:08.682Z"
+  },
+  {
+    "id": "4308a85e-f667-4326-99d0-e10dce9a279b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:19:12.774Z"
+  },
+  {
+    "id": "124a2022-3504-4ce0-ae37-94ceb905cf36",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:19:15.029Z"
+  },
+  {
+    "id": "bd4213ed-13b6-48cd-9ee8-f05d0586346b",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:19:15.047Z"
+  },
+  {
+    "id": "4c736c63-452d-4d68-9c57-48b22e9046b2",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:19:25.876Z"
+  },
+  {
+    "id": "45761577-3b8e-4b69-803d-d1caba58a67d",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:19:25.893Z"
+  },
+  {
+    "id": "5ce892a4-29a9-473f-8b0f-18706187e474",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-28T12:19:25.909Z"
+  },
+  {
+    "id": "2f4df028-9c46-4c39-a764-2d41e3339eef",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "16551b0e-ead5-40ca-aea0-88b0c3671907",
+    "created_at": "2026-05-28T12:19:29.303Z"
+  },
+  {
+    "id": "ceda24dc-602b-4f73-aec6-6ef99586193c",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "cdfb4bb5-0f67-43dc-9680-58afee4141b5",
+    "created_at": "2026-05-28T12:19:29.322Z"
+  },
+  {
+    "id": "078e4516-f6b1-4fe5-85ee-dd19b1f1f435",
+    "user_id": "dbefa2dd-fb5a-46b6-9fe7-ed4a47026e4c",
+    "action": "更新排期",
+    "target_type": "schedule",
+    "target_id": "e827d09f-5af7-4653-a0f0-a1193ee5c537",
+    "created_at": "2026-05-28T12:19:29.342Z"
+  }
+]
