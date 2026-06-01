@@ -14,6 +14,8 @@
           end-placeholder="结束日期"
           value-format="YYYY-MM-DD"
           style="width: 260px"
+          popper-class="system-date-popper"
+          :shortcuts="dateShortcuts"
           @change="fetchData"
         />
         <el-button @click="fetchData">
@@ -197,6 +199,7 @@ import api from '../api'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Download, Refresh, Delete } from '@element-plus/icons-vue'
 import { formatNumber, formatRoi, formatProfit, getRoiClass, getProfitClass, getTrendIcon, getTrendColor } from '../utils/format'
+import { dateShortcuts } from '../utils/dateShortcuts'
 
 const loading = ref(false)
 const dateRange = ref(null)

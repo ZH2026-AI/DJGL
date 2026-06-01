@@ -28,6 +28,7 @@
             end-placeholder="结束日期"
             value-format="YYYY-MM-DD"
             style="width: 240px"
+            popper-class="system-date-popper"
             :shortcuts="dateShortcuts"
           />
         </el-form-item>
@@ -404,6 +405,7 @@ import { useFieldConfig } from '../composables/useFieldConfig'
 import { useClipboard } from '../composables/useClipboard'
 import { useTableUtils } from '../composables/useTableUtils'
 import { useCloudLink } from '../composables/useCloudLink'
+import { dateShortcuts } from '../utils/dateShortcuts'
 
 const DRAMA_COLUMNS = [
   { key: 'online_date', label: '上线日期', align: 'left' },
@@ -426,42 +428,6 @@ const copyrights = ref([])
 const pagination = reactive({ page: 1, pageSize: 10, total: 0 })
 const filterForm = reactive({ name: '', status: '', dateRange: null })
 
-const dateShortcuts = [
-  {
-    text: '今天',
-    value: () => {
-      const today = new Date().toISOString().slice(0, 10)
-      return [today, today]
-    }
-  },
-  {
-    text: '近7天',
-    value: () => {
-      const end = new Date()
-      const start = new Date()
-      start.setTime(start.getTime() - 3600 * 1000 * 24 * 7)
-      return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)]
-    }
-  },
-  {
-    text: '近30天',
-    value: () => {
-      const end = new Date()
-      const start = new Date()
-      start.setTime(start.getTime() - 3600 * 1000 * 24 * 30)
-      return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)]
-    }
-  },
-  {
-    text: '本月',
-    value: () => {
-      const now = new Date()
-      const start = new Date(now.getFullYear(), now.getMonth(), 1)
-      const end = new Date(now.getFullYear(), now.getMonth() + 1, 0)
-      return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)]
-    }
-  }
-]
 const { typeOptions, categoryOptions, statusOptions, getTypeTagClass, getCategoryTagClass, getStatusTagClass } = useFieldConfig()
 
 const { copyText } = useClipboard()

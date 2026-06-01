@@ -12,7 +12,8 @@ router.get('/', authenticate, (req, res) => {
     const visibleDramas = filterDramasByGroups(allDramas, getUserGroups(req));
 
     const today = new Date().toISOString().slice(0, 10);
-    const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+    const statsStart = req.query.startDate || null;
+    const statsEnd = req.query.endDate || null;
 
     // --- Base stats ---
     const stats = {
@@ -24,82 +25,78 @@ router.get('/', authenticate, (req, res) => {
       ad_iap_today: 0,
       ad_iaa_today: 0,
       ad_profit_today: 0,
-      ad_roi_today: 0,
-      ad_cost_change: 0,
-      ad_iap_change: 0,
-      ad_iaa_change: 0,
-      ad_profit_change: 0,
-      ad_roi_change: 0
+      ad_roi_today: 0
     };
 
-    // --- Ad data stats (today vs yesterday) ---
+    // --- Ad data stats (range if params provided, otherwise today) ---
     if (db.db && db.db.prepare) {
       try {
-        const todayStats = db.db.prepare(`
-          SELECT
-            COALESCE(SUM("消耗"), 0) as cost,
-            COALESCE(SUM("IAP回收"), 0) as iap,
-            COALESCE(SUM("IAA回收"), 0) as iaa
-          FROM ad_data
-          WHERE "数据日期" = ?
-        `).get(today);
+        let statsRow;
+        if (statsStart && statsEnd) {
+          statsRow = db.db.prepare(`
+            SELECT
+              COALESCE(SUM("消耗"), 0) as cost,
+              COALESCE(SUM("IAP回收"), 0) as iap,
+              COALESCE(SUM("IAA回收"), 0) as iaa
+            FROM ad_data
+            WHERE "数据日期" >= ? AND "数据日期" <= ?
+          `).get(statsStart, statsEnd);
+        } else {
+          statsRow = db.db.prepare(`
+            SELECT
+              COALESCE(SUM("消耗"), 0) as cost,
+              COALESCE(SUM("IAP回收"), 0) as iap,
+              COALESCE(SUM("IAA回收"), 0) as iaa
+            FROM ad_data
+            WHERE "数据日期" = ?
+          `).get(today);
+        }
 
-        const yesterdayStats = db.db.prepare(`
-          SELECT
-            COALESCE(SUM("消耗"), 0) as cost,
-            COALESCE(SUM("IAP回收"), 0) as iap,
-            COALESCE(SUM("IAA回收"), 0) as iaa
-          FROM ad_data
-          WHERE "数据日期" = ?
-        `).get(yesterday);
-
-        if (todayStats) {
-          stats.ad_cost_today = todayStats.cost;
-          stats.ad_iap_today = todayStats.iap;
-          stats.ad_iaa_today = todayStats.iaa;
-          stats.ad_profit_today = todayStats.iap + todayStats.iaa - todayStats.cost;
-          stats.ad_roi_today = todayStats.cost > 0
-            ? ((todayStats.iap + todayStats.iaa) / todayStats.cost * 100)
+        if (statsRow) {
+          stats.ad_cost_today = statsRow.cost;
+          stats.ad_iap_today = statsRow.iap;
+          stats.ad_iaa_today = statsRow.iaa;
+          stats.ad_profit_today = statsRow.iap + statsRow.iaa - statsRow.cost;
+          stats.ad_roi_today = statsRow.cost > 0
+            ? ((statsRow.iap + statsRow.iaa) / statsRow.cost * 100)
             : 0;
         }
 
-        if (yesterdayStats) {
-          const yesterdayProfit = yesterdayStats.iap + yesterdayStats.iaa - yesterdayStats.cost;
-          const yesterdayRoi = yesterdayStats.cost > 0
-            ? ((yesterdayStats.iap + yesterdayStats.iaa) / yesterdayStats.cost * 100)
-            : 0;
-
-          // Day-over-day change (percentage points for roi, absolute for others)
-          stats.ad_cost_change = yesterdayStats.cost > 0
-            ? ((stats.ad_cost_today - yesterdayStats.cost) / yesterdayStats.cost * 100) : 0;
-          stats.ad_iap_change = yesterdayStats.iap > 0
-            ? ((stats.ad_iap_today - yesterdayStats.iap) / yesterdayStats.iap * 100) : 0;
-          stats.ad_iaa_change = yesterdayStats.iaa > 0
-            ? ((stats.ad_iaa_today - yesterdayStats.iaa) / yesterdayStats.iaa * 100) : 0;
-          stats.ad_profit_change = Math.abs(yesterdayProfit) > 0
-            ? ((stats.ad_profit_today - yesterdayProfit) / Math.abs(yesterdayProfit) * 100) : 0;
-          stats.ad_roi_change = stats.ad_roi_today - yesterdayRoi;
-        }
       } catch (e) {
         // ad_data table may not exist yet — that's fine
         console.warn('ad_data stats query failed:', e.message);
       }
     }
 
-    // --- Trend data: last 7 days of ad_data ---
+    // --- Trend data: accepts optional startDate/endDate, defaults to last 7 days ---
+    const trendStart = req.query.startDate || null;
+    const trendEnd = req.query.endDate || null;
     let trend = [];
     if (db.db && db.db.prepare) {
       try {
-        trend = db.db.prepare(`
-          SELECT "数据日期" as date,
-            COALESCE(SUM("消耗"), 0) as cost,
-            COALESCE(SUM("IAP回收"), 0) as iap,
-            COALESCE(SUM("IAA回收"), 0) as iaa
-          FROM ad_data
-          WHERE "数据日期" >= date('now', '-7 days')
-          GROUP BY "数据日期"
-          ORDER BY "数据日期"
-        `).all();
+        if (trendStart && trendEnd) {
+          trend = db.db.prepare(`
+            SELECT "数据日期" as date,
+              COALESCE(SUM("消耗"), 0) as cost,
+              COALESCE(SUM("IAP回收"), 0) as iap,
+              COALESCE(SUM("IAA回收"), 0) as iaa
+            FROM ad_data
+            WHERE "数据日期" >= ? AND "数据日期" <= ?
+            GROUP BY "数据日期"
+            ORDER BY "数据日期"
+          `).all(trendStart, trendEnd);
+        } else {
+          trend = db.db.prepare(`
+            SELECT "数据日期" as date,
+              COALESCE(SUM("消耗"), 0) as cost,
+              COALESCE(SUM("IAP回收"), 0) as iap,
+              COALESCE(SUM("IAA回收"), 0) as iaa
+            FROM ad_data
+            WHERE "数据日期" >= date('now', '-7 days')
+            GROUP BY "数据日期"
+            ORDER BY "数据日期"
+          `).all();
+        }
       } catch (e) {
         console.warn('ad_data trend query failed:', e.message);
       }

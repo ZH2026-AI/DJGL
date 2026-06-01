@@ -557,7 +557,6 @@ code {
   background: var(--bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-2xl);
-  padding: 1.5rem;
   background-image: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(16, 185, 129, 0.08), transparent),
                     linear-gradient(to bottom, rgba(255, 255, 255, 0.02), transparent);
   transition: all 0.3s;
@@ -1157,7 +1156,6 @@ code {
   background: var(--bg-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-2xl);
-  padding: 1.5rem;
   transition: all 0.3s;
 }
 
@@ -1193,7 +1191,7 @@ code {
 }
 
 .dashboard-panel-body {
-  padding: 8px 24px 16px;
+  padding: 12px 24px 20px;
 }
 
 /* ─────────────────────────────────────────
@@ -2339,6 +2337,49 @@ code {
   background: var(--color-danger);
   border-radius: 50%;
   border: 2px solid var(--bg-surface);
+}
+
+/* ─── 统一日期选择器弹出面板（紧凑布局） ─── */
+.system-date-popper {
+  font-size: 12px !important;
+}
+.system-date-popper .el-picker-panel__sidebar {
+  width: 97px !important;
+}
+.system-date-popper .el-picker-panel__shortcut {
+  padding: 4px 12px !important;
+  font-size: 12px !important;
+  line-height: 1.6 !important;
+}
+.system-date-popper .el-picker-panel__body {
+  min-width: 200px !important;
+}
+.system-date-popper .el-date-picker__header {
+  margin: 8px 8px 6px !important;
+}
+.system-date-popper .el-date-picker__header-label {
+  font-size: 12px !important;
+}
+.system-date-popper .el-date-table th,
+.system-date-popper .el-date-table td {
+  padding: 2px 0 !important;
+  font-size: 11px !important;
+}
+.system-date-popper .el-date-table td {
+  height: 24px !important;
+}
+.system-date-popper .el-date-table .cell {
+  height: 24px !important;
+  line-height: 24px !important;
+  padding: 0 2px !important;
+}
+.system-date-popper .el-picker-panel__footer {
+  padding: 4px 8px !important;
+}
+.system-date-popper .el-picker-panel__footer .el-button {
+  padding: 4px 10px !important;
+  font-size: 11px !important;
+  height: 26px !important;
 }
 
 /* ─── ROI / 利润 颜色类（全局统一） ─── */

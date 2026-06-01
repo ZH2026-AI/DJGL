@@ -28,15 +28,6 @@
     <!-- 筛选区 -->
     <div class="filter-section">
       <div class="filter-row">
-        <div class="date-presets">
-          <el-button
-            v-for="p in datePresets"
-            :key="p.label"
-            :type="activePreset === p.label ? 'primary' : 'default'"
-            size="small"
-            @click="applyPreset(p)"
-          >{{ p.label }}</el-button>
-        </div>
         <el-date-picker
           v-model="dateRange"
           type="daterange"
@@ -44,7 +35,9 @@
           start-placeholder="开始日期"
           end-placeholder="结束日期"
           value-format="YYYY-MM-DD"
-          style="width: 260px"
+          style="--el-date-editor-width: 200px; width: 200px"
+          popper-class="system-date-popper"
+          :shortcuts="dateShortcuts"
           @change="onDateChange"
         />
         <el-input
@@ -199,11 +192,12 @@
 </template>
 
 <script setup>
-import { ref, computed, onMounted, watch } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import api from '../api'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Upload, Download, List, Delete, Search, Document } from '@element-plus/icons-vue'
 import { formatNumber, formatRoi, formatProfit, getRoiClass, getProfitClass } from '../utils/format'
+import { dateShortcuts } from '../utils/dateShortcuts'
 
 const FORMULA_SAFE_RE = /^[0-9a-zA-Z_.+\-*/() ]+$/
 const DEFAULT_ROI_FORMULA = '(iap+iaa)/cost'
@@ -253,31 +247,13 @@ const showImportRecords = ref(false)
 const importRecords = ref([])
 const sortProp = ref('')
 const sortOrder = ref('')
-const activePreset = ref('')
-
-const datePresets = [
-  { label: '今天', getRange: () => { const d = new Date(); const s = d.toISOString().slice(0, 10); return [s, s]; } },
-  { label: '昨天', getRange: () => { const d = new Date(); d.setDate(d.getDate() - 1); const s = d.toISOString().slice(0, 10); return [s, s]; } },
-  { label: '最近7天', getRange: () => { const e = new Date(); const s = new Date(); s.setDate(s.getDate() - 6); return [s.toISOString().slice(0, 10), e.toISOString().slice(0, 10)]; } },
-  { label: '最近30天', getRange: () => { const e = new Date(); const s = new Date(); s.setDate(s.getDate() - 29); return [s.toISOString().slice(0, 10), e.toISOString().slice(0, 10)]; } },
-  { label: '本月', getRange: () => { const d = new Date(); const s = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-01`; return [s, d.toISOString().slice(0, 10)]; } },
-  { label: '上月', getRange: () => { const d = new Date(); d.setDate(0); const end = d.toISOString().slice(0, 10); const s = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-01`; return [s, end]; } }
-]
-
 const uploadUrl = '/api/ad-data/upload'
 const uploadHeaders = computed(() => {
   const token = localStorage.getItem('token')
   return token ? { Authorization: `Bearer ${token}` } : {}
 })
 
-function applyPreset(preset) {
-  activePreset.value = preset.label
-  dateRange.value = preset.getRange()
-  handleSearch()
-}
-
 function onDateChange() {
-  activePreset.value = ''
   handleSearch()
 }
 
@@ -478,8 +454,4 @@ onMounted(() => fetchData())
   flex-wrap: wrap;
 }
 
-.date-presets {
-  display: flex;
-  gap: 4px;
-}
 </style>

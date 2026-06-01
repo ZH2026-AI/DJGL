@@ -45,6 +45,7 @@
             end-placeholder="结束日期"
             value-format="YYYY-MM-DD"
             style="width: 240px"
+            popper-class="system-date-popper"
             :shortcuts="dateShortcuts"
           />
         </el-form-item>
@@ -165,6 +166,7 @@ import { ArrowRight, Setting, CopyDocument, Plus, Delete } from '@element-plus/i
 import { useFieldConfig } from '../composables/useFieldConfig'
 import { useClipboard } from '../composables/useClipboard'
 import { useTableUtils } from '../composables/useTableUtils'
+import { dateShortcuts } from '../utils/dateShortcuts'
 
 const LINK_COLUMNS = [
   { key: 'online_date', label: '上线日期', align: 'left' },
@@ -211,13 +213,6 @@ const dramas = ref([])
 const expandedDramas = ref(new Set())
 const filterForm = reactive({ drama_id: '', dateRange: null })
 const allLinkNames = ref(ALL_LINK_NAMES)
-
-const dateShortcuts = [
-  { text: '今天', value: () => { const today = new Date().toISOString().slice(0, 10); return [today, today] } },
-  { text: '近7天', value: () => { const end = new Date(); const start = new Date(); start.setTime(start.getTime() - 3600 * 1000 * 24 * 7); return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)] } },
-  { text: '近30天', value: () => { const end = new Date(); const start = new Date(); start.setTime(start.getTime() - 3600 * 1000 * 24 * 30); return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)] } },
-  { text: '本月', value: () => { const now = new Date(); const start = new Date(now.getFullYear(), now.getMonth(), 1); const end = new Date(now.getFullYear(), now.getMonth() + 1, 0); return [start.toISOString().slice(0, 10), end.toISOString().slice(0, 10)] } }
-]
 
 const createDialog = reactive({
   visible: false,
